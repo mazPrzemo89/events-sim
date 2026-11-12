@@ -15,6 +15,7 @@ jobs:
         uses: aws-actions/configure-aws-credentials@v4
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
+          role-session-name: samplerolesession
           aws-region: ${{ vars.AWS_REGION || 'eu-west-2' }}
       - name: List S3 buckets
         run: |
